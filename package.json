@@ -35,7 +35,7 @@
     "@vercel/node": "^34.0.0",
     "@vitest/coverage-v8": "^5.0.5",
     "nock": "^15.0.7",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5"
