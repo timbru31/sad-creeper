@@ -180,8 +180,8 @@ importers:
         specifier: ^26.6.6
         version: 26.6.6
       '@vercel/node':
-        specifier: ^34.0.0
-        version: 34.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.7.0)
+        specifier: ^37.0.0
+        version: 37.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.10.0)
       '@vitest/coverage-v8':
         specifier: ^5.0.5
         version: 5.0.5(vitest@5.0.5)
@@ -1227,8 +1227,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/build-utils@15.7.0':
-    resolution: {integrity: sha512-851SQdDE+oEBo8hEst+ja+M2DNOrP87qmf5fV/f5CO6MzAfk1Dw0fIp/6jkOVadnbXCl9d0YDpQty9+uYzNj4A==}
+  '@vercel/build-utils@15.10.0':
+    resolution: {integrity: sha512-RaCWKqCYg0jbfWDNPCccS/QIgbvMg2wbzB2X2YUlccmFA+Xb38XmZCHNM6iK4lZNXv91C17JZb/8p2kMYtrH9g==}
 
   '@vercel/error-utils@2.2.1':
     resolution: {integrity: sha512-9DhP8jP7raLML4hGsBemxX5fXuQnu5xxMV+HjGygGbzEmVK/+KyJ3QP2Cw7PdF0uXdb9N0Qa4c3tRGH34ZX6vw==}
@@ -1238,10 +1238,10 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vercel/node@34.0.0':
-    resolution: {integrity: sha512-rrijN7XblFwa62tnZqrpDED231+NZolLYjlv2f5y7O+saMsM2igazPSkTm0xmWhmLlkrdAorqustdVnLuL6lCg==}
+  '@vercel/node@37.0.0':
+    resolution: {integrity: sha512-hD+aibT9Sn30Jw4wjT4s9ddThibRfSB7XvJ3pnWmsaWP5v7pLYNBanGOQU6VgAwlP9JqcHzg1qYuFCRbqhCqRw==}
     peerDependencies:
-      '@vercel/build-utils': 15.7.0
+      '@vercel/build-utils': 15.10.0
 
   '@vercel/static-config@3.4.4':
     resolution: {integrity: sha512-WppaPyEKQhO8qo5gVee3mSo1QSCgDZaUcUDHrqICSlt90oYeC/SHTmKCPWY1x1NB9hU+kR2oDzJwAeRKKv5NIw==}
@@ -1486,6 +1486,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
@@ -2765,7 +2766,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vercel/build-utils@15.7.0':
+  '@vercel/build-utils@15.10.0':
     dependencies:
       cjs-module-lexer: 1.2.3
       es-module-lexer: 1.5.0
@@ -2791,13 +2792,13 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vercel/node@34.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.7.0)':
+  '@vercel/node@37.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.10.0)':
     dependencies:
       '@edge-runtime/node-utils': 2.3.0
       '@edge-runtime/primitives': 4.1.0
       '@edge-runtime/vm': 3.2.0
       '@types/node': 20.11.0
-      '@vercel/build-utils': 15.7.0
+      '@vercel/build-utils': 15.10.0
       '@vercel/error-utils': 2.2.1
       '@vercel/nft': 1.10.0
       '@vercel/static-config': 3.4.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
