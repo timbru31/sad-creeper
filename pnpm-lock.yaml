@@ -180,8 +180,8 @@ importers:
         specifier: ^26.6.6
         version: 26.6.6
       '@vercel/node':
-        specifier: ^41.0.0
-        version: 41.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.14.0)
+        specifier: ^42.0.1
+        version: 42.0.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.15.1)
       '@vitest/coverage-v8':
         specifier: ^5.0.5
         version: 5.0.5(vitest@5.0.5)
@@ -1241,24 +1241,24 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/build-utils@15.14.0':
-    resolution: {integrity: sha512-16PhWgyJfcz2I27JGqwpG7Q72SEAZuILopPlSFJYk+IuYkh0vYmiyQv7JS9fv1AGZ5ZaQRJvG2Q5uEz6V7/HXQ==}
+  '@vercel/build-utils@15.15.1':
+    resolution: {integrity: sha512-4nJwvW/30cPU6BnSk8oZpesN7O7CyuOJDCZomz9KYlvfOIxKfXGvIE0O4lw9qYFARiLRHEdlSp8ZSElPIRZPKA==}
 
-  '@vercel/error-utils@2.2.2':
-    resolution: {integrity: sha512-/9u0e2pRp3KlBb3xOH6Al/UsK8EazxmsDYgrba7Byx3hJXLirJuF4MQBlFHc+NLBXgD/aun4OeS+9D5gyd9nqQ==}
+  '@vercel/error-utils@2.2.4':
+    resolution: {integrity: sha512-UN4avgQ7tvcfB5vW5yobbxwFxQbazZ6jZkmqJUk2lse4jjIuYxeTwsBPQdOZOWay8NZgfx/vbCUZ7xJ7yQi0DQ==}
 
   '@vercel/nft@1.11.2':
     resolution: {integrity: sha512-joJ/I0qH6GN+aB+GH1Eq5ID2BEbp0PbBNjXmOz1EpaE3uYN7PwQ2Gou6hfw5zwRTYj6EcHzLlk78gkJY15lp2w==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vercel/node@41.0.0':
-    resolution: {integrity: sha512-NNTVczf8UL99fefeAxcWO1cPQoevcPV5M06TFmp0x5l2coHEX+xUR7PGaO5vaYVxKJ6obYwjtzR7/+h0DWIVkQ==}
+  '@vercel/node@42.0.1':
+    resolution: {integrity: sha512-e4FCDQ30LngXFfV6V3BR4ug7wcB5v8KARNzrabUqXr6ROIMF/nnMIG/w9ATg7J6t3yywNuAA1QW34b3SoSENbQ==}
     peerDependencies:
-      '@vercel/build-utils': 15.14.0
+      '@vercel/build-utils': 15.15.1
 
-  '@vercel/static-config@3.4.5':
-    resolution: {integrity: sha512-j8hKQOVSuNqcjb05kixrxBYFd3npSCm5nNjQ6nypjYSXAhdgvNI04Qj9Sxp8OnUdaELuTVbl8L4/5bUViBjhiQ==}
+  '@vercel/static-config@3.4.7':
+    resolution: {integrity: sha512-gpiaFa5KSczS1VWoaMRgo38RIh0lXFElREY0L9j7WSLMAIXLlBWeGKoe/Ivoo1fUgY4uhAC0iz47TfhoTUJK2g==}
 
   '@vitest/coverage-v8@5.0.5':
     resolution: {integrity: sha512-4KpkGdIrSqBihx/JyP/e+S+IKB98etg1XDQiLAxksLfcShnwi1VReGeOT9NI43hLHbknosKp/1CCLn9Zgcs8mg==}
@@ -2799,12 +2799,12 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@vercel/build-utils@15.14.0':
+  '@vercel/build-utils@15.15.1':
     dependencies:
       cjs-module-lexer: 1.2.3
       es-module-lexer: 1.5.0
 
-  '@vercel/error-utils@2.2.2': {}
+  '@vercel/error-utils@2.2.4': {}
 
   '@vercel/nft@1.11.2':
     dependencies:
@@ -2825,16 +2825,16 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vercel/node@41.0.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.14.0)':
+  '@vercel/node@42.0.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@vercel/build-utils@15.15.1)':
     dependencies:
       '@edge-runtime/node-utils': 2.3.0
       '@edge-runtime/primitives': 4.1.0
       '@edge-runtime/vm': 3.2.0
       '@types/node': 22.19.19
-      '@vercel/build-utils': 15.14.0
-      '@vercel/error-utils': 2.2.2
+      '@vercel/build-utils': 15.15.1
+      '@vercel/error-utils': 2.2.4
       '@vercel/nft': 1.11.2
-      '@vercel/static-config': 3.4.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@vercel/static-config': 3.4.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       async-listen: 3.0.0
       cjs-module-lexer: 1.2.3
       edge-runtime: 2.5.9
@@ -2856,7 +2856,7 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vercel/static-config@3.4.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@vercel/static-config@3.4.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
       ajv: 8.6.3
       json-schema-to-ts: 1.6.4
